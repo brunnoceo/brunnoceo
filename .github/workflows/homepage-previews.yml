@@ -1,0 +1,96 @@
+name: Publish homepage GIF previews
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/homepage-previews.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Capture public homepages and create GIFs
+        run: |
+          python -m pip install playwright pillow
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import io
+          import math
+          from pathlib import Path
+
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+
+          sites = {
+              "rf-offshore": "https://rf-offshore.com/#inicio",
+              "rf-wallmarket": "https://rfwallmarket.com/",
+              "brunnodev": "https://brunnodev.store/",
+          }
+          previews = Path("assets")
+          previews.mkdir(exist_ok=True)
+
+          with sync_playwright() as playwright:
+              browser = playwright.chromium.launch()
+              for name, url in sites.items():
+                  page = browser.new_page(viewport={"width": 1280, "height": 800})
+                  response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                  if response is None or not response.ok:
+                      raise RuntimeError(f"Could not load {url}")
+                  page.locator("h1").first.wait_for(state="visible", timeout=30000)
+                  page.evaluate("document.fonts.ready")
+                  page.wait_for_timeout(1800)
+                  screenshot = page.screenshot(type="jpeg", quality=90)
+                  page.close()
+
+                  with Image.open(io.BytesIO(screenshot)) as source:
+                      width, height = source.size
+                      frames = []
+                      for step in range(32):
+                          zoom = 1 + 0.06 * (1 - math.cos(math.tau * step / 32))
+                          crop_width, crop_height = width / zoom, height / zoom
+                          x = (width - crop_width) * 0.5
+                          y = (height - crop_height) * 0.28
+                          frame = source.resize(
+                              (780, round(780 * height / width)),
+                              Image.Resampling.LANCZOS,
+                              box=(x, y, x + crop_width, y + crop_height),
+                          )
+                          frames.append(frame.quantize(colors=128))
+                      destination = previews / f"{name}.gif"
+                      frames[0].save(destination, save_all=True, append_images=frames[1:],
+                                     duration=100, loop=0, optimize=True)
+                      with Image.open(destination) as gif:
+                          assert gif.n_frames == 32 and gif.info["loop"] == 0
+
+          readme = Path("README.md")
+          content = readme.read_text()
+          for name, url in sites.items():
+              image = f"[![Animated homepage preview](assets/{name}.gif)]({url})"
+              if image in content:
+                  continue
+              label = {
+                  "rf-offshore": "RF Soluções Offshore",
+                  "rf-wallmarket": "RF WALLMARKET",
+                  "brunnodev": "BrunnoDev",
+              }[name]
+              lines = content.splitlines()
+              index = next(i for i, line in enumerate(lines)
+                           if line.startswith(f"<summary><strong>{label}</strong>"))
+              lines[index + 1:index + 1] = ["", image]
+              content = "\n".join(lines) + "\n"
+          readme.write_text(content)
+          PY
+      - name: Publish previews on the default branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/rf-offshore.gif assets/rf-wallmarket.gif assets/brunnodev.gif
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish animated company homepage previews"
+          git push
