@@ -21,6 +21,8 @@ Expand a company card to see its focus and open its official website.
 <details>
 <summary><strong>RF Soluções Offshore</strong> · Marine and offshore electrical services</summary>
 
+[![Animated homepage preview](assets/rf-offshore.gif)](https://rf-offshore.com/#inicio)
+
 RF Soluções Offshore provides electrical maintenance and technical services for marine and offshore operations. Its work includes preventive and corrective maintenance, equipment installation, generator testing, and electrical insulation testing.
 
 **Leadership priority**  
@@ -33,6 +35,8 @@ Make safe execution and clear testing records part of every maintenance engageme
 <details>
 <summary><strong>RF WALLMARKET</strong> · 24-hour autonomous retail</summary>
 
+[![Animated homepage preview](assets/rf-wallmarket.gif)](https://rfwallmarket.com/)
+
 RF WALLMARKET brings 24-hour self-service retail to residential and commercial spaces. The company designs, deploys, and manages two formats, the full-size **Wallmarket 24h** and the compact **Box 24h**, using its own retail technology.
 
 **Leadership priority**  
@@ -44,6 +48,8 @@ Match each store format and operating model to the space and the people who use 
 
 <details>
 <summary><strong>BrunnoDev</strong> · Open-source software laboratory</summary>
+
+[![Animated homepage preview](assets/brunnodev.gif)](https://brunnodev.store/)
 
 BrunnoDev is my laboratory for open-source projects, developer tools, and interactive demos. One example is **DevStart Lab**, a browser-based learning environment for practicing programming fundamentals and GitHub workflows.
 
