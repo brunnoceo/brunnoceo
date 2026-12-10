@@ -2,7 +2,7 @@
 
 # brunnoceo
 
-**Brunno Silveira | Chief Executive Officer**
+**brunnodev | Executive Officer**
 
 Offshore electrical services · Autonomous retail · Open-source software
 
