@@ -1,73 +1,50 @@
 <div align="center">
-
-# brunnoceo
-
-**brunnodev | Executive Officer**
-
-Offshore electrical services · Autonomous retail · Open-source software
-
-[Companies](#companies) · [Leadership priorities](#leadership-priorities) · [Connect](#connect)
-
+  <img src="assets/executive-banner.gif" width="100%" alt="Brunno Silveira · Executive Profile">
 </div>
 
-## Executive profile
+# Brunno Silveira
 
-I lead businesses in offshore electrical services and autonomous retail, and I build open-source software through BrunnoDev. My role is to set direction, decide where to invest, and stay close to how the work is delivered.
+**CEO at [RF Offshore](https://rf-offshore.com/) & [RF Wallmarket](https://rfwallmarket.com/)**
+
+This is the executive GitHub profile of **[@brunnojob](https://github.com/brunnojob)**. I lead businesses in offshore electrical services and autonomous retail, and build open-source software through BrunnoDev.
+
+## Directory
+
+| Destination | Explore |
+| --- | --- |
+| **Open-source projects** | [@brunnojob on GitHub](https://github.com/brunnojob) |
+| **BrunnoDev Laboratory** | [Developer tools, experiments, and interactive demos](https://brunnodev.store/) |
 
 ## Companies
 
-Expand a company card to see its focus and open its official website.
+Select either company to open its animated website preview. Click the preview to visit the official site.
 
 <details>
-<summary><strong>RF Soluções Offshore</strong> · Marine and offshore electrical services</summary>
+<summary><strong>RF Offshore</strong> · Marine and offshore electrical services</summary>
 
-[![Animated homepage preview](assets/rf-offshore.gif)](https://rf-offshore.com/#inicio)
+[![Animated preview of the RF Offshore website](assets/rf-offshore.gif)](https://rf-offshore.com/)
 
-RF Soluções Offshore provides electrical maintenance and technical services for marine and offshore operations. Its work includes preventive and corrective maintenance, equipment installation, generator testing, and electrical insulation testing.
+RF Soluções Offshore provides preventive and corrective electrical maintenance, equipment installation, generator testing, and electrical insulation testing for marine and offshore operations.
 
-**Leadership priority**  
-Make safe execution and clear testing records part of every maintenance engagement.
+**Leadership focus** · Safe execution, maintenance planning, and traceable test results.
 
-[Explore RF Soluções Offshore](https://rf-offshore.com/#inicio)
+[Visit RF Offshore](https://rf-offshore.com/)
 
 </details>
 
 <details>
-<summary><strong>RF WALLMARKET</strong> · 24-hour autonomous retail</summary>
+<summary><strong>RF Wallmarket</strong> · 24-hour autonomous retail</summary>
 
-[![Animated homepage preview](assets/rf-wallmarket.gif)](https://rfwallmarket.com/)
+[![Animated preview of the RF Wallmarket website](assets/rf-wallmarket.gif)](https://rfwallmarket.com/)
 
-RF WALLMARKET brings 24-hour self-service retail to residential and commercial spaces. The company designs, deploys, and manages two formats, the full-size **Wallmarket 24h** and the compact **Box 24h**, using its own retail technology.
+RF Wallmarket designs, deploys, and manages self-service stores for residential and commercial spaces. Its formats include **Wallmarket 24h** and the compact **Box 24h**.
 
-**Leadership priority**  
-Match each store format and operating model to the space and the people who use it.
+**Leadership focus** · Site viability, self-checkout, and day-to-day store operations.
 
-[Explore RF WALLMARKET](https://rfwallmarket.com/)
-
-</details>
-
-<details>
-<summary><strong>BrunnoDev</strong> · Open-source software laboratory</summary>
-
-[![Animated homepage preview](assets/brunnodev.gif)](https://brunnodev.store/)
-
-BrunnoDev is my laboratory for open-source projects, developer tools, and interactive demos. One example is **DevStart Lab**, a browser-based learning environment for practicing programming fundamentals and GitHub workflows.
-
-**Leadership priority**  
-Publish tools people can try, understand, and contribute to.
-
-[Visit the Laboratory](https://brunnodev.store/) · [Browse GitHub repositories](https://github.com/brunnojob?tab=repositories)
+[Visit RF Wallmarket](https://rfwallmarket.com/)
 
 </details>
-
-## Leadership priorities
-
-| Area | What I focus on |
-| --- | --- |
-| Offshore services | Safety, maintenance planning, and traceable test results |
-| Retail operations | Site viability, self-checkout, and day-to-day store management |
-| Open source | Working demos, clear documentation, and a straightforward path to contributing |
 
 ## Connect
 
-For offshore service inquiries, retail deployments, or open-source collaboration, reach me through [LinkedIn](https://www.linkedin.com/in/brunnojob/) or [GitHub](https://github.com/brunnojob).
+[LinkedIn](https://www.linkedin.com/in/brunnojob/)
